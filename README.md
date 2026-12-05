@@ -1,0 +1,2 @@
+# HBM Research Lab
+Run `pip install -r requirements.txt` and `streamlit run app.py`. Configure OpenAI-compatible chat and embedding endpoints. Upload concepts and personas, customize anchors, run and export. Independent human ratings are required for validation. Based on arXiv:2510.08338v3. Text-only single-session prototype; not validated at production scale. Never upload identifiable human records.
